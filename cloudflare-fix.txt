@@ -1,0 +1,18 @@
+# PENTING: Update .env dengan konfigurasi berikut untuk fix Mixed Content Error
+
+# 1. Update APP_URL ke HTTPS
+APP_URL=https://sugai.fs-server.icu
+
+# 2. Force HTTPS untuk semua route
+FORCE_HTTPS=true
+
+# 3. Session configuration untuk HTTPS
+SESSION_SECURE_COOKIE=true
+SESSION_SAME_SITE=lax
+
+# 4. Trusted proxies untuk Cloudflare
+TRUST_PROXIES=*
+
+# Setelah update .env, jalankan perintah berikut:
+# php artisan config:clear
+# php artisan config:cache 
